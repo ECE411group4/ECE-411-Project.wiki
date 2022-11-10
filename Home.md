@@ -13,7 +13,8 @@
 <p>Development first began on September 29th, 2022 with the creation of group 4</p>
 
 <h3>Week 1</h3>
-Week 1 was used as an introduction to this practicum. Group 4 was formed this week and the preliminary schedule and expectations were set. [Preliminary Schedule](https://docs.google.com/spreadsheets/d/1twCRPw3f1fM6UpD6sp7HqeOtgVNsGnRDn8ECwVK1k0k/edit#gid=775101814)
+Week 1 was used as an introduction to this practicum. Group 4 was formed this week and the preliminary schedule and expectations were set. <a href="https://docs.google.com/spreadsheets/d/1twCRPw3f1fM6UpD6sp7HqeOtgVNsGnRDn8ECwVK1k0k/edit#gid=775101814">Preliminary Schedule</a>
+
 <h3>Week 1</h3>
-Week 2 was for generating Ideas for this group. Ultimately, Decibel meter was the winning idea. For a breakdown of all 3 ideas with general breakdown of original scope, use attached PDF
-<a href="[/uploads/media/default/0001/01/540cb75550adf33f281f29132dddd14fded85bfc.pdf](https://github.com/ECE411group4/ECE-411-Project/files/9977391/HW.Wk.03-1.pdf)">Ideas.pdf</a>
+Week 2 was for generating Ideas for this group. Ultimately, Decibel meter was the winning idea. For a breakdown of all 3 ideas with general breakdown of original scope, go to 
+
