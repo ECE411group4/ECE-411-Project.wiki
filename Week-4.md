@@ -1,0 +1,1 @@
+The only thing that was required for week 4 was the assignment to make a decision. This was not related to the project. 
