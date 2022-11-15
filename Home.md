@@ -6,7 +6,7 @@
 
 ***
 
-<p>The objective of this project is to rapidly prototype,test, and build a decibel meter that can be used to measure loudness at a manufacturing floor conditions and determine if manufacturing floor is within Occupational Safety and Health Administration(OSHA) standards</p>
+<p>The objective of this project is to rapidly prototype, test, and build a decibel meter that can be used to measure noise levels under industrial/commercial conditions and determine if noise levels are within Occupational Safety and Health Administration(OSHA) standards</p>
 <br>
 
 <h2>Development</h2>
