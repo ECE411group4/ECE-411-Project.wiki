@@ -3,7 +3,7 @@
 <br>
 <h4>Executive Summary / Concept of Operations</h4>
 <ul>
-<li>Abriefsummary of your device. What does it do? Why?Who uses it? How do they use it? After reading this, the reader should have an understanding of your device and the context in which it's used.</li>
+<li>A brief summary of your device. What does it do? Why?Who uses it? How do they use it? After reading this, the reader should have an understanding of your device and the context in which it's used.</li>
 </ul>
 <h4>Brief Market Analysis<h4>
 <ul>
