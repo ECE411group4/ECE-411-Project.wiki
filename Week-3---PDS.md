@@ -51,7 +51,7 @@
 <li>May use a higher fidelity display (like OLED)</li>
 </ul>
 <h3>System Architecture</h3>
-![system Architecture](https://github.com/ECE411group4/ECE-411-Project/blob/main/Images/system_architecture.jpg?raw=true)
+<img src="https://github.com/ECE411group4/ECE-411-Project/blob/main/Images/system_architecture.jpg?raw=true" alt="system Architecture"> 
 <h3>Design Specification</h3>
 <ul>
 <li>Noise sensor with a working range of 0-124 dB</li>
