@@ -34,7 +34,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>$8.99</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>1</td>
     <td>U1</td>
     <td>P</td>
     <td>Arduino</td>
@@ -43,10 +43,10 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>Arduino</td>
     <td>7630049201477</td>
     <td>$12</td>
-    <td>$48</td>
+    <td>$12</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>1</td>
     <td>*2/LightSens</td>
     <td>P</td>
     <td>Ambient</td>
@@ -55,10 +55,10 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>SparkFun</td>
     <td>BOB-08688</td>
     <td>$4.95</td>
-    <td>$19.80</td>
+    <td>$4.95</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>1</td>
     <td>MIC</td>
     <td>P</td>
     <td>InvenSense</td>
@@ -67,10 +67,10 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>SparkFun</td>
     <td>BOB-18011</td>
     <td>$6.95</td>
-    <td>$27.80</td>
+    <td>$6.95</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>1</td>
     <td>U2, U3, U4, U5, U6, U7, U8, U9, U10, U11, U12</td>
     <td>P</td>
     <td>NeoPixel</td>
@@ -79,7 +79,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>AdaFruit</td>
     <td>1655</td>
     <td>$4.50</td>
-    <td>$18</td>
+    <td>$4.50</td>
   </tr>
   <tr>
     <td>1</td>
@@ -88,7 +88,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>Kemet</td>
     <td>C0805C105Z4VACTU</td>
     <td>1 μF ±10% 16V Ceramic Capacitor X5R 0603</td>
-    <td>Newark</td>
+    <td>Digikey</td>
     <td>12AC0624</td>
     <td>$0.07</td>
     <td>$0.07</td>
@@ -100,7 +100,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>ON Semiconductor</td>
     <td>MBR0520LT1G</td>
     <td>20 V, 500 mA Schottky Diode</td>
-    <td>RSComponents</td>
+    <td>Digikey</td>
     <td>463432</td>
     <td>$0.16</td>
     <td>$0.16</td>
@@ -112,7 +112,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>Vishay Semiconductors</td>
     <td>SMAJ12A-E3/61</td>
     <td>Transient Voltage Suppressor</td>
-    <td>Mouser</td>
+    <td>Digikey</td>
     <td>625-SMAJ12A-E3</td>
     <td>$0.43</td>
     <td>$0.43</td>
@@ -124,7 +124,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>Bourns</td>
     <td>TC33X-2-104E</td>
     <td>100 kΩ Trimmer</td>
-    <td>Newark</td>
+    <td>Digikey</td>
     <td>12AC2558</td>
     <td>$0.16</td>
     <td>$0.16</td>
@@ -136,7 +136,7 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>Yageo</td>
     <td>RC0805FR-0710KL</td>
     <td>10 kΩ ±1%, 125 mW, 150 V Chip Resistor</td>
-    <td>Newark</td>
+    <td>Digikey</td>
     <td>85X1799</td>
     <td>$0.0</td>
     <td>$0.0</td>
@@ -148,10 +148,34 @@ For week 6, we were tasked with creating a rough draft of CAD, generating a Bill
     <td>RECOM</td>
     <td>R-785.0-1.0</td>
     <td>1.0 Amp SIP3 Single Output</td>
-    <td>Newark</td>
+    <td>Digikey</td>
     <td>62X9542</td>
     <td>$8.53</td>
     <td>$8.53</td>
   </tr>
+  <tr>
+    <td>1</td>
+    <td>SW1</td>
+    <td>P</td>
+    <td>TE Connectivity ALCOSWITCH</td>
+    <td>1571563-9</td>
+    <td>Tactile switch 0.05 A 24 V</td>
+    <td>Digikey</td>
+    <td>450-2047-1-ND</td>
+    <td>$0.52</td>
+    <td>$0.52</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>S1</td>
+    <td>P</td>
+    <td>E-Switch</td>
+    <td>EG2208</td>
+    <td>Slide Switch DPDT Through Hole, Right Angle, 200 mA 30 V</td>
+    <td>Digikey</td>
+    <td>EG1941-ND</td>
+    <td>$0.94</td>
+    <td>$0.94</td>
+  </tr>
 </table> 
-TOTAL: $123.41
+TOTAL: $38.70
