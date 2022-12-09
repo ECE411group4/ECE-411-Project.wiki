@@ -7,4 +7,4 @@ The breadboard prototype can be viewed at this <a href="https://www.youtube.com/
 
 Finally, the board layout:
 ![3D view of circuit](https://github.com/ECE411group4/ECE-411-Project/blob/main/Images/3d%20view.png)
-![Layout ](https://github.com/ECE411group4/ECE-411-Project/blob/main/Images/layout.jpg)
+![Layout](https://github.com/ECE411group4/ECE-411-Project/blob/4857ae49d7a31e21a8dfb2eb1177e2c1779dec18/Images/Decibel%20Meter%20Preliminary%20Schematic.jpg)
