@@ -1,7 +1,6 @@
 # Group 4 Practicum: Decibel Meter 
-
 <p align="center"> ECE 411 <br> FALL '22 </p>
-
+<img src="https://github.com/ECE411group4/ECE-411-Project/blob/main/Images/finalproduct.png?raw=true" alt="final" align="center"> 
 <h2>Objective</h2>
 
 ***
