@@ -1,4 +1,4 @@
-For week 7, we were tasked with sending our project to the fabricator as well as finishing our CAD model.
+For week 8, we were tasked with sending our project to the fabricator as well as finishing our CAD model.
 
 We used OSH Park for fabrication.
 
