@@ -15,14 +15,14 @@ Week 2 was for generating project ideas for this group. We were tasked with comi
 <p>It’s the extreme end of shrunken keyboards. It only has 4 keys, 1, 0, delete, enter. You have to type in ASCII. Practical? No. Funny? Yes.</p><br>
 <ul>
 <li>sensor(s): The 4 input keys.</li>
-<li>controller(s):Arduino nano every, which can be programmed to be a USB device to emulate a keyboard. SIPO shift registers for the 2 displays, PISO shift register for the input keys.</li>
-<li>actuator(s):1x 10 LED display to show the 8 ASCII bits. 1x alphanumeric display to show the letter that will be sent when enter is pressed. Lastly, the character that is displayed on the computer screen.</li>
+<li>controller(s): Arduino Nano Every, which can be programmed to be a USB device to emulate a keyboard. SIPO shift registers for the 2 displays, and PISO shift register for the input keys.</li>
+<li>actuator(s):1x 10 LED display to show the 8 ASCII bits. 1x alphanumeric display to show the letter that will be sent when enter is pressed. Lastly, the character is displayed on the computer screen.</li>
 </ul>
 
 
 
 
-<h2>IDEA 3:Sound Activated Light Switch Mover</h2>
+<h2>IDEA 3: Sound Activated Light Switch Mover</h2>
 <p>This device registers a pattern of sound and then turns on or off the light switch it is mounted on.</p><br>
 <ul>
 <li>sensor(s): Sound sensor</li>
